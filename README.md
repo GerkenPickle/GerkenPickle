@@ -17,7 +17,8 @@
 ## 🚀 Projects
 - **[File Conversion Tool](https://github.com/GerkenPickle/file-converter)** – Designed a user-friendly file converter prototype focused on usability and accessibility.  
 - **InCollege Networking Platform** – Python-based networking platform prototype built with Agile methodology and Git.  
-- **[CNN Flag Classifier](https://github.com/GerkenPickle/Flag-Identification-CNN)** – PyTorch model that classifies country flags, applies data augmentation, and benchmarks CPU/GPU performance. 
+- **[CNN Flag Classifier](https://github.com/GerkenPickle/Flag-Identification-CNN)** – PyTorch model that classifies country flags, applies data augmentation, and benchmarks CPU/GPU performance.
+- **[CallCenter Analytics](https://github.com/GerkenPickle/PythonSQL-Project)** – Python backend for managing and analyzing call center data with SQLite and CSV integration.
 - *(More projects coming soon!)*  
 
 ---
